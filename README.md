@@ -1,5 +1,10 @@
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+
+# `cokedupp`
+**lua developer · roblox scripter**
+
+---
+
 </div>
 
 ### about me
@@ -10,9 +15,7 @@
 <br />
 
 ### core skills
-<p align="left">
-  <img src="https://skillicons.dev" />
-</p>
+> **`Lua`** · **`Luau`** · **`Roblox Studio`** · **`Git`** · **`GitHub`** · **`VS Code`**
 
 - **languages:** lua / luau
 - **platforms:** roblox studio
@@ -21,4 +24,4 @@
 <br />
 
 ### contact
-[![Discord](https://shields.io)](https://discord.com)
+- **discord:** `cokedup1`
