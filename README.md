@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
-<!--
-**cokedupp/cokedupp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### about me
+- lua developer with 1+ year of experience building custom roblox scripts and systems.
+- focused on clean, optimized, and reliable code.
+- open for commissions, collaborations, or questions — hit me up on discord: **`cokedup1`**
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### core skills
+<p align="left">
+  <img src="https://skillicons.dev" />
+</p>
+
+- **languages:** lua / luau
+- **platforms:** roblox studio
+- **tools:** git, github, vs code
+
+<br />
+
+### contact
+[![Discord](https://shields.io)](https://discord.com)
